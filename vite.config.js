@@ -30,7 +30,7 @@ function studioBuild(env) {
         `media-src 'self' blob: https://res.cloudinary.com ${api}`.trim(),
         `frame-src ${site}`,
         "style-src 'self' 'unsafe-inline'",
-        "font-src 'self'",
+        "font-src 'self' data:",
         "script-src 'self'",
         "object-src 'none'",
         "base-uri 'self'",
